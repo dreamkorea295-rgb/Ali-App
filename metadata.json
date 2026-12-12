@@ -1,0 +1,6 @@
+{
+  "name": "Ulpathalagama Elephant Alert",
+  "description": "Community elephant sighting reporting and admin-verified safety alerts for Ulpathalagama villagers in Sinhala and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
